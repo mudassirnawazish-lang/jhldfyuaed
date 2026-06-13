@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Background Color</title>
+</head>
+<body>
+
+    <h2>Random Background Color Generator</h2>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+
+        function changeColor() {
+
+            var colors = [
+                "red",
+                "blue",
+                "green",
+                "yellow",
+                "pink",
+                "orange",
+                "purple"
+            ];
+
+            var randomColor =
+                colors[Math.floor(Math.random() * colors.length)];
+
+            document.body.style.backgroundColor = randomColor;
+        }
+
+    </script>
+
+</body>
+</html>
